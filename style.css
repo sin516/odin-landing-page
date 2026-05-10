@@ -1,13 +1,35 @@
-.header {
-    display: flex;
-
+body {
+    font-family: 'roboto'
 }
 
-.header-logo {
+.header {
+    display: flex;
+    background-color: #1F2937;
+    justify-content: space-around;
+    align-items: center;
     font-family: 'Roboto';
 }
 
-.header-links {
-    display: flex;
+.header-logo {
+    font-size: 24px;
+    color: #f9faf8;
+    font-weight: bold;
     
+
+}
+
+.header-links {
+    font-size: 18px;
+    
+}
+ul
+{
+    list-style-type: none;
+    display: flex;
+    gap: 18px;
+}
+
+a {
+    text-decoration: none;
+    color: #e5e7eb
 }
