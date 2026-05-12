@@ -126,3 +126,36 @@ a {
     font-size: 24px;
     font-weight: 900;
 }
+
+.section-call-to-action {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 100px;
+
+}
+.action-container {
+    background-color: #3882f6;
+    flex-grow: 1;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: #f9faf8;
+    padding: 40px 50px;
+    border-radius: 10px;
+    
+}
+
+.action-header {
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.action-container .text .subtext{
+    font-size: 18px;
+
+}
+
+.action-container .sign-up {
+    border: 2px solid #f9faf8;
+}
